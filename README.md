@@ -1,7 +1,7 @@
 # EdTech CRM Lead Funnel & Conversion Dashboard - Excel MIS Analytics
 
 ## Situation & Task
-Education counselling teams often struggle with messy CRM exports, duplicate student entries, and fragmented follow-up tracking across counsellors and lead sources. The goal of this project was to audit **66 raw EdTech student leads** (originally a Think For Education Data Analyst Intern assessment) and build a formula-driven Excel MIS workbook covering data cleaning logs, counsellor conversion rates, chat/call cross-tabs, top courses/states, and an executive dashboard.
+Education counselling teams often struggle with messy CRM exports, duplicate student entries, and fragmented follow-up tracking across counsellors and lead sources. The goal of this project was to audit **raw EdTech student leads** (originally a Think For Education Data Analyst Intern assessment) and build a formula-driven Excel MIS workbook covering data cleaning logs, counsellor conversion rates, chat/call cross-tabs, top courses/states, and an executive dashboard.
 
 ## Action (Tech Stack & Workflow)
 * **Tools Used:** WPS Office Spreadsheets / Microsoft Excel, Formulas (`COUNTIF`, `COUNTIFS`, `IF/OR/AND`, `RANK`, `TRIM`/`PROPER`), Pivot Tables, Native Charts
